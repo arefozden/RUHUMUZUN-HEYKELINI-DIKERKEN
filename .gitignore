@@ -1,0 +1,15 @@
+*.pdf
+database/
+reports/
+public/covers/
+__pycache__/
+
+*.zip
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+.env
+node_modules/
+dist/
+.venv/
